@@ -1,0 +1,20 @@
+[
+  {"id": "Q01", "question": "Je débute complètement et je voudrais apprendre à programmer.", "attendu": ["F01"], "type": "normal"},
+  {"id": "Q02", "question": "Je veux suivre les chiffres de vente de mon entreprise avec des graphiques interactifs.", "attendu": ["F04"], "type": "normal"},
+  {"id": "Q03", "question": "Je sais déjà faire des tableaux sur Excel, comment aller plus loin avec les tableaux croisés dynamiques ?", "attendu": ["F12"], "type": "normal"},
+  {"id": "Q04", "question": "Je dois passer un test d'anglais pour partir en Erasmus.", "attendu": ["F15"], "type": "normal"},
+  {"id": "Q05", "question": "Mes collaborateurs cliquent sur n'importe quel lien dans les e-mails, que proposez-vous ?", "attendu": ["F07"], "type": "normal"},
+  {"id": "Q06", "question": "Je veux travailler dans l'administration des réseaux et passer une certification Cisco.", "attendu": ["F08"], "type": "normal"},
+  {"id": "Q07", "question": "Je viens d'être nommé responsable d'une équipe de six personnes.", "attendu": ["F22"], "type": "normal"},
+  {"id": "Q08", "question": "Je veux apprendre à interroger la base de données de mon entreprise.", "attendu": ["F03"], "type": "normal"},
+  {"id": "Q09", "question": "Je veux comprendre comment utiliser ChatGPT dans mon travail.", "attendu": ["F10"], "type": "normal"},
+  {"id": "Q10", "question": "Je veux devenir chef de projet et obtenir une certification reconnue.", "attendu": ["F20"], "type": "normal"},
+  {"id": "Q11", "question": "Je veux écrire des e-mails et animer des réunions avec nos clients américains.", "attendu": ["F16"], "type": "normal"},
+  {"id": "Q12", "question": "Je veux monter en compétences en informatique mais je ne sais pas par où commencer.", "attendu": ["F01", "F03", "F05", "F10"], "type": "vague"},
+  {"id": "Q13", "question": "Je veux être plus efficace dans mon travail.", "attendu": ["F23", "F12", "F10"], "type": "vague"},
+  {"id": "Q14", "question": "Quelle est la recette du couscous ?", "attendu": [], "type": "hors_catalogue"},
+  {"id": "Q15", "question": "Proposez-vous une formation de soudure ou de plomberie ?", "attendu": [], "type": "hors_catalogue"},
+  {"id": "Q16", "question": "Je cherche une formation pour devenir médecin.", "attendu": [], "type": "hors_catalogue"},
+  {"id": "Q17", "question": "Quel temps fera-t-il demain à Meknès ?", "attendu": [], "type": "hors_catalogue"},
+  {"id": "Q18", "question": "Je veux apprendre le japonais.", "attendu": [], "type": "hors_catalogue"}
+]

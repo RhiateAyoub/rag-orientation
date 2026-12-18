@@ -1,0 +1,5 @@
+Taux estimé de bonnes réponses dans le top 3 : 90%
+Questions que je pense ratées :
+1. Q05 : parce que la question n'as pas de mots présents dans la description de la formation.
+2. Q09 : parce que ChatGPT n'est pas mentionné explicitement dans la description de la formation attendue.
+3. Q20 : parce que la question contient le mot programmation, cela peut orienter vers la formation python par exemple.

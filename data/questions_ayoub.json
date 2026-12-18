@@ -1,0 +1,74 @@
+[
+  {
+    "id": "Q19",
+    "question": "Je passe beaucoup de temps à traiter manuellement des fichiers de données et à préparer des rapports chaque semaine. Existe-t-il une solution pour automatiser ce travail ?",
+    "attendu": ["F02", "F12"],
+    "type": "normal"
+  },
+  {
+    "id": "Q20",
+    "question": "Je souhaite créer un site web avec des pages interactives, mais je ne connais encore aucun langage de programmation.",
+    "attendu": ["F05"],
+    "type": "normal"
+  },
+  {
+    "id": "Q21",
+    "question": "Je maîtrise déjà JavaScript et je voudrais apprendre à développer des interfaces web réutilisables et dynamiques.",
+    "attendu": ["F06"],
+    "type": "normal"
+  },
+  {
+    "id": "Q22",
+    "question": "Notre entreprise souhaite migrer une partie de ses applications vers les services informatiques d'Amazon. Quelle formation pourrait nous aider à comprendre cette transition ?",
+    "attendu": ["F09"],
+    "type": "normal"
+  },
+  {
+    "id": "Q23",
+    "question": "Je voudrais apprendre à mieux organiser les tâches de mon équipe, répartir les responsabilités et suivre l'avancement du travail.",
+    "attendu": ["F20", "F22"],
+    "type": "piege"
+  },
+  {
+    "id": "Q24",
+    "question": "Je travaille dans une entreprise et je dois régulièrement présenter des résultats à la direction. Je voudrais produire des supports visuels plus professionnels.",
+    "attendu": ["F04", "F14"],
+    "type": "piege"
+  },
+  {
+    "id": "Q25",
+    "question": "Je souhaite améliorer mon anglais pour communiquer avec des collègues étrangers, notamment lors de réunions et dans mes échanges professionnels.",
+    "attendu": ["F16"],
+    "type": "piege"
+  },
+  {
+    "id": "Q26",
+    "question": "Je connais les bases des bases de données et je voudrais apprendre à extraire des informations, mais aussi à créer des tableaux de bord pour les analyser.",
+    "attendu": ["F03", "F04"],
+    "type": "piege"
+  },
+  {
+    "id": "Q27",
+    "question": "Je suis responsable de la communication d'une petite entreprise et je souhaite apprendre à gérer les campagnes publicitaires sur Google et les réseaux sociaux.",
+    "attendu": [],
+    "type": "hors_catalogue"
+  },
+  {
+    "id": "Q28",
+    "question": "Je travaille dans le service financier et je voudrais apprendre à établir un bilan comptable, enregistrer les opérations et préparer les déclarations fiscales.",
+    "attendu": [],
+    "type": "hors_catalogue"
+  },
+  {
+    "id": "Q29",
+    "question": "Je souhaite apprendre à communiquer avec des partenaires allemands et acquérir les bases nécessaires pour échanger dans leur langue.",
+    "attendu": ["F19"],
+    "type": "normal"
+  },
+  {
+    "id": "Q30",
+    "question": "Je voudrais mieux gérer les demandes de mes clients, convaincre les prospects hésitants et développer des relations commerciales durables.",
+    "attendu": ["F24"],
+    "type": "normal"
+  }
+]

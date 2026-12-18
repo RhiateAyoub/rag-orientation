@@ -1,0 +1,67 @@
+=== 23 questions avec fiche attendue, 7 hors catalogue ===
+(rang = position de la première bonne fiche ; '-' = absente du classement)
+Q01 normal  attendu F01      vecteurs: rang 1  | bm25: rang 2 
+Q02 normal  attendu F04      vecteurs: rang 1  | bm25: rang 1 
+Q03 normal  attendu F12      vecteurs: rang 1  | bm25: rang 1 
+Q04 normal  attendu F15      vecteurs: rang 3  | bm25: rang 2 
+Q05 normal  attendu F07      vecteurs: rang 2  | bm25: rang 8 
+Q06 normal  attendu F08      vecteurs: rang 1  | bm25: rang 1 
+Q07 normal  attendu F22      vecteurs: rang 1  | bm25: rang 1 
+Q08 normal  attendu F03      vecteurs: rang 1  | bm25: rang 1 
+Q09 normal  attendu F10      vecteurs: rang 4  | bm25: rang 3   <-- RATE (top 3)
+Q10 normal  attendu F20      vecteurs: rang 2  | bm25: rang 1 
+Q11 normal  attendu F16      vecteurs: rang 1  | bm25: rang 1 
+Q12 vague   attendu F01,F03,F05,F10 vecteurs: rang 1  | bm25: rang 3 
+Q13 vague   attendu F23,F12,F10 vecteurs: rang 2  | bm25: rang - 
+Q19 normal  attendu F02,F12  vecteurs: rang 1  | bm25: rang 1 
+Q20 normal  attendu F05      vecteurs: rang 1  | bm25: rang 1 
+Q21 normal  attendu F06      vecteurs: rang 2  | bm25: rang 2 
+Q22 normal  attendu F09      vecteurs: rang 1  | bm25: rang 1 
+Q23 piege   attendu F20,F22  vecteurs: rang 1  | bm25: rang 1 
+Q24 piege   attendu F04,F14  vecteurs: rang 1  | bm25: rang 2 
+Q25 piege   attendu F16      vecteurs: rang 1  | bm25: rang 1 
+Q26 piege   attendu F03,F04  vecteurs: rang 1  | bm25: rang 1 
+Q29 normal  attendu F19      vecteurs: rang 1  | bm25: rang 1 
+Q30 normal  attendu F24      vecteurs: rang 1  | bm25: rang 1 
+
+=== Résumé (recherche seule, sans LLM) ===
+[Toutes]
+  embeddings : top1 17/23 | top3 22/23 (96%) | top5 23/23 | MRR 0.85
+  bm25       : top1 15/23 | top3 21/23 (91%) | top5 21/23 | MRR 0.77
+[normal]
+  embeddings : top1 12/17 | top3 16/17 (94%) | top5 17/17 | MRR 0.83
+  bm25       : top1 12/17 | top3 16/17 (94%) | top5 16/17 | MRR 0.82
+[piege]
+  embeddings : top1  4/4 | top3  4/4 (100%) | top5  4/4 | MRR 1.00
+  bm25       : top1  3/4 | top3  4/4 (100%) | top5  4/4 | MRR 0.88
+[vague]
+  embeddings : top1  1/2 | top3  2/2 (100%) | top5  2/2 | MRR 0.75
+  bm25       : top1  0/2 | top3  1/2 (50%) | top5  1/2 | MRR 0.17
+
+=== Distance de la meilleure fiche (plus petit = plus proche) ===
+Vraies questions : min 0.134 | médiane 0.163 | max 0.196
+Hors catalogue   : min 0.180 | médiane 0.194 | max 0.235
+  Q27 hors catalogue : 0.180  (fiche la plus proche : F24)
+  Q15 hors catalogue : 0.183  (fiche la plus proche : F10)
+  Q16 hors catalogue : 0.187  (fiche la plus proche : F10)
+  Q18 hors catalogue : 0.194  (fiche la plus proche : F19)
+  Q28 hors catalogue : 0.196  (fiche la plus proche : F17)
+  Q14 hors catalogue : 0.215  (fiche la plus proche : F08)
+  Q17 hors catalogue : 0.235  (fiche la plus proche : F23)
+
+=== Effet du seuil (refus si la meilleure distance > seuil) ===
+seuil | hors catalogue refusées (voulu) | vraies questions refusées à tort (à éviter)
+0.15 | 7/7 | 18/23
+0.16 | 7/7 | 14/23
+0.17 | 7/7 | 9/23
+0.18 | 6/7 | 4/23
+0.19 | 4/7 | 2/23
+0.20 | 2/7 | 0/23
+0.21 | 2/7 | 0/23
+0.22 | 1/7 | 0/23
+
+Vraies questions refusées avec le seuil actuel (0.18) :
+  Q02 0.185  Je veux suivre les chiffres de vente de mon entreprise avec des graphi
+  Q09 0.180  Je veux comprendre comment utiliser ChatGPT dans mon travail.
+  Q13 0.192  Je veux être plus efficace dans mon travail.
+  Q23 0.196  Je voudrais apprendre à mieux organiser les tâches de mon équipe, répa
